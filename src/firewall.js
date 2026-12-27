@@ -6,13 +6,12 @@ const path = require('node:path');
 
 const CREEM_STARTER_PASS_9_URL = 'https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx';
 const CREEM_PRO_MONTHLY_URL = 'https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1';
-const CREEM_PRO_ANNUAL_URL = 'https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv';
 const KEY_CLAIM_URL = 'https://slopsquat-api.tryouraitools.com/claim';
 const KEY_CLAIM_API_URL = 'https://slopsquat-api.tryouraitools.com/v1/keys/claim';
 const HOMEPAGE_URL =
   'https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=openvsx&utm_medium=ext&utm_campaign=exp014_env_firewall';
 const MANAGER_EXPENSE_NOTE =
-  'Quick security request: I am using AI Env & Context Firewall in our IDE to block .env secret leaks into AI context and poisoned .cursorrules prompt injections before PR merge. Can I expense the $9/30d Starter Pass (or $19/mo Pro / $49/yr Annual Bundle)? Instant Creem PDF/VAT receipt included.';
+  'Quick security request: I am using AI Env & Context Firewall in our IDE to block .env secret leaks into AI context and poisoned .cursorrules prompt injections before PR merge. Can I expense the $9/30d Starter Pass (or $19/mo Pro)? Instant Creem PDF/VAT receipt included.';
 
 const OFFLINE_GRACE_MS = 14 * 24 * 60 * 60 * 1000;
 const MAX_SCAN_FILE_BYTES = 512 * 1024;
@@ -598,7 +597,6 @@ function buildMarkdownPrReport(audit) {
 
 module.exports = {
   AI_IGNORE_FILENAMES,
-  CREEM_PRO_ANNUAL_URL,
   CREEM_PRO_MONTHLY_URL,
   CREEM_STARTER_PASS_9_URL,
   HOMEPAGE_URL,

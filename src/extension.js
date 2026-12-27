@@ -4,7 +4,6 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vscode = require('vscode');
 const {
-  CREEM_PRO_ANNUAL_URL,
   CREEM_PRO_MONTHLY_URL,
   CREEM_STARTER_PASS_9_URL,
   HOMEPAGE_URL,
@@ -91,7 +90,7 @@ class FirewallTreeProvider {
     const items = [
       new FirewallItem(
         this.hasPro ? 'Tier: PRO ACTIVE (14-Day Offline Grace)' : 'Tier: FREE LOCAL FIREWALL',
-        this.hasPro ? 'SARIF + Auto-Redaction Active' : 'Unlock $9 Pass / $19/mo / $49/yr',
+        this.hasPro ? 'SARIF + Auto-Redaction Active' : 'Unlock $9 Pass / $19/mo',
         { command: this.hasPro ? 'aiEnvFirewall.activateKey' : 'aiEnvFirewall.openUpgrade', title: 'Manage Plan' },
       ),
       new FirewallItem('Scan Workspace Now (Free)', '.env*, .cursorignore, rules, mcp.json', {
@@ -165,11 +164,6 @@ async function openUpgradePicker() {
         label: '$(credit-card) Starter Pro Monthly - $19/mo (Creem)',
         description: 'Recurring team license with 14-day offline grace cache & VAT/PDF receipt',
         url: CREEM_PRO_MONTHLY_URL,
-      },
-      {
-        label: '$(verified) Annual Pro Bundle - $49/yr (Best Value)',
-        description: 'Full year of Pro IDE + PR firewall automation via Creem',
-        url: CREEM_PRO_ANNUAL_URL,
       },
       {
         label: '$(key) Claim Key from Creem Checkout ID (ch_...)',
@@ -528,7 +522,7 @@ function renderEnvFirewallWebviewHtml({ audit, unlocked, gatewayStatus = '', fir
       const proSession = await getActiveProSession(context);
       if (!proSession) {
         const choice = await vscode.window.showInformationMessage(
-          '1-Click Workspace Auto-Redaction requires a $9 Starter Pass (30d), $19/mo Pro, or $49/yr Annual Key (instant Creem PDF/VAT receipt).',
+          '1-Click Workspace Auto-Redaction requires a $9 Starter Pass (30d) or $19/mo Pro key (instant Creem PDF/VAT receipt).',
           'Unlock ($9 / $19 / $49)',
           'Activate Key (ch_...)',
           'Copy Expense Note',
@@ -569,7 +563,7 @@ function renderEnvFirewallWebviewHtml({ audit, unlocked, gatewayStatus = '', fir
       const proSession = await getActiveProSession(context);
       if (!proSession) {
         const choice = await vscode.window.showInformationMessage(
-          'Team SARIF 2.1.0 & PR Audit Export requires a $9 Starter Pass (30d), $19/mo Pro, or $49/yr Annual Key.',
+          'Team SARIF 2.1.0 & PR Audit Export requires a $9 Starter Pass (30d) or $19/mo Pro key.',
           'Unlock ($9 / $19 / $49)',
           'Activate Key (ch_...)',
           'Copy Expense Note',

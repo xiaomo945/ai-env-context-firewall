@@ -12,7 +12,6 @@ Protect **Cursor, Windsurf, Claude Code, Cline, and VS Code** workspaces from si
 | **Free Local Firewall** | Unlimited `.env*`, `.cursorrules`, `AGENTS.md`, `mcp.json` scan + **1-Click `.cursorignore` & `.claudeignore` Hardening** | `$0` | Built-In |
 | **30-Day Starter Pass** | 1-Click **Auto-Redact (`${REDACTED_*}`)** across AI context + **SARIF 2.1.0 & PR Security Audit Export** | **`$9` / 30d** | [Get $9 Starter Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx?utm_source=openvsx&utm_medium=readme&utm_campaign=exp014_env_firewall) |
 | **Starter Pro Monthly** | Full team workspace auto-redaction + 14-day offline grace + PR blocker export (cancel anytime) | **`$19` / mo** | [Get Monthly Pro via Creem](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1?utm_source=openvsx&utm_medium=readme&utm_campaign=exp014_env_firewall) |
-| **Annual Pro Bundle** | Full year of IDE + GitHub PR SARIF compliance automation (best team value) | **`$49` / yr** | [Get Annual Pro via Creem](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv?utm_source=openvsx&utm_medium=readme&utm_campaign=exp014_env_firewall) |
 
 > **Company Card Friendly (1-Field Key, Zero Account Required):**
 > - **Instant 1-Field Activation**: Paste your Creem Checkout ID (`ch_...`) via `AI Env Firewall: Activate Pro Key or Creem Checkout ID` (or claim online at [slopsquat-api.tryouraitools.com/claim](https://slopsquat-api.tryouraitools.com/claim)).

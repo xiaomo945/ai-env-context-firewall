@@ -3,7 +3,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {
-  CREEM_PRO_ANNUAL_URL,
   CREEM_PRO_MONTHLY_URL,
   CREEM_STARTER_PASS_9_URL,
   KEY_CLAIM_URL,
@@ -56,7 +55,6 @@ function buildCiSummary(audit, { sarifPath = '' } = {}) {
     '### Team IDE Firewall & One-Click Redaction (Creem Direct - Company Card Friendly)',
     `- **30-Day Starter Pass ($9 one-time for 30 days)**: [Get $9 Starter Pass via Creem](${CREEM_STARTER_PASS_9_URL})`,
     `- **Starter Pro ($19/mo, cancel anytime)**: [Subscribe via Creem](${CREEM_PRO_MONTHLY_URL})`,
-    `- **Annual Pro Bundle ($49/yr)**: [Get Annual Pro via Creem](${CREEM_PRO_ANNUAL_URL})`,
     `- **Instant Activation**: [Claim Key from Creem Checkout ID](${KEY_CLAIM_URL})`,
     '',
   );

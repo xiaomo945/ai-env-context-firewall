@@ -6,7 +6,6 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const {
-  CREEM_PRO_ANNUAL_URL,
   CREEM_PRO_MONTHLY_URL,
   CREEM_STARTER_PASS_9_URL,
   OFFLINE_GRACE_MS,
@@ -133,7 +132,7 @@ test('Creem Checkout ID claim + 14-day offline grace cache & strict Track B isol
   assert.equal(claimed.tier, 'starter_pass');
   assert.ok(CREEM_STARTER_PASS_9_URL.startsWith('https://www.creem.io/product/'));
   assert.ok(CREEM_PRO_MONTHLY_URL.startsWith('https://www.creem.io/product/'));
-  assert.ok(CREEM_PRO_ANNUAL_URL.startsWith('https://www.creem.io/product/'));
+  assert.ok(!fs.readFileSync(path.resolve(import.meta.dirname, '..', 'src/extension.js'), 'utf8').includes('CREEM_PRO_ANNUAL_URL'));
 
   const files = ['package.json', 'README.md', 'CHANGELOG.md', 'action.yml', 'src/firewall.js', 'src/extension.js', 'src/cli.js', 'scripts/build-vsix.mjs', 'tests/firewall.test.mjs'];
   const banned = [
