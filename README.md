@@ -7,6 +7,11 @@
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/ai-env-context-firewall](https://github.com/marketplace/actions/ai-env-context-firewall)
 - **Free Companion Web Tool**: [tryouraitools.com/tools/vibecheck-rls-claude-audit/](https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=github&utm_medium=readme&utm_campaign=exp014_env_firewall)
 
+```bash
+code --install-extension flyinghippo.ai-env-context-firewall
+```
+
+
 Protect **Cursor, Windsurf, Claude Code, Cline, and VS Code** workspaces from silent **`.env` secret ingestion** and **poisoned `.cursorrules` / `AGENTS.md` / `CLAUDE.md` prompt injections** (100% local zero-upload scanning).
 
 | Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
